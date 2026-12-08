@@ -1,0 +1,25 @@
+changelog:
+  exclude:
+    labels:
+      - no-changelog
+  categories:
+    - title: Security fixes
+      labels:
+        - security
+      color: "b60205"
+    - title: New features
+      labels:
+        - enhancement
+      color: "0e8a16"
+    - title: Fixes
+      labels:
+        - bug
+      color: "fbca04"
+    - title: Documentation
+      labels:
+        - documentation
+      color: "0075ca"
+    - title: Other changes
+      labels:
+        - "*"
+      color: "cccccc"
