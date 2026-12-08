@@ -4,6 +4,15 @@ All notable changes to RowShield PG are recorded in this file.
 The format follows Keep a Changelog.
 Versions follow Semantic Versioning.
 
+## [Unreleased]
+
+### Added
+
+- Banner generator in TypeScript with no dependency, in
+  `tools/banner.ts`, plus the generated banner in `docs/`.
+- Continuous integration that applies the migrations to PostgreSQL 16
+  and runs the cross-tenant test on every push.
+
 ## [1.0.0] - 2026-12-07
 
 ### Added

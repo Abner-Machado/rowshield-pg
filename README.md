@@ -1,5 +1,7 @@
 # RowShield PG
 
+![RowShield PG](docs/banner.png)
+
 PostgreSQL Row Level Security for multi-tenant apps, written the way
 a backend engineer writes it after shipping tenant isolation in
 production and sleeping well afterwards.
